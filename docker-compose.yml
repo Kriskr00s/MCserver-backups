@@ -1,0 +1,30 @@
+
+
+
+services:
+
+  paper:
+
+    image: itzg/minecraft-server:latest
+
+    container_name: mc-paper
+
+    restart: unless-stopped
+
+    ports:
+
+      - "25565:25565"
+
+    environment:
+
+      EULA: "TRUE"
+
+      TYPE: "PAPER"
+
+      VERSION: "1.21.8"
+
+      MEMORY: "2G"
+
+    volumes:
+
+      - ./data:/data
